@@ -1,1 +1,4 @@
-User-agent: *Allow: /Sitemap: https://voeux-nouvel-an-2027.pages.dev/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://voeux-nouvel-an-2027.pages.dev/sitemap.xml
